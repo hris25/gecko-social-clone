@@ -13,7 +13,7 @@ import { Pricing } from "@/components/Pricingdemo";
 export default function Home() {
   return (
     <>
-    <div className="overflow-x-hidden">
+    <div className="overflow-x-hidden bg-black text-white">
       <Banner />
       <Navbar />
       <Hero />

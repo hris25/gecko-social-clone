@@ -1,6 +1,7 @@
 
 import LogoImage from '../assets/icons/logo.svg';
 import MenuIcon from '../assets/icons/menu.svg';
+import Link from 'next/link';
 
 
 export const Navbar = () => {
@@ -26,7 +27,7 @@ export const Navbar = () => {
         <a href="#" className='text-opacity-60 text-white hover:text-opacity-100 transition'>Updates</a>
         <a href="#" className='text-opacity-60 text-white hover:text-opacity-100 transition'>Help</a>
         <a href="#" className='text-opacity-60 text-white hover:text-opacity-100 transition'>Customers</a>
-        <button className='bg-white py-2 px-4 rounded-lg text-black'>Get for free</button>
+        <Link href="/login" className='bg-white py-2 px-4 rounded-lg text-black'>Join</Link>
       </nav>
 
       </div>

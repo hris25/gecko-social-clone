@@ -4,6 +4,7 @@ import ArrowIcon from '../assets/icons/arrow-w.svg'
 import MessageImage from '../assets/images/message.png'
 import Image from 'next/image';
 import {motion} from 'framer-motion'
+import Link from 'next/link'
 import { AnimatedGradientTextDemo } from './animatedtext';
 
 export const Hero = () => {
@@ -36,7 +37,7 @@ export const Hero = () => {
       <p className='text-xl text-center mt-8 max-w-md'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit quod dicta, nisi autem dignissimos consequatur? Unde saepe eius nam. Minima at quaerat non quae qui consequatur hic nam neque earum.</p>
       </div>
       <div className="flex justify-center mt-8">
-      <button className='bg-white text-black py-3 px-5 rounded-lg font-medium'>Get for free</button>
+      <Link href="/login" className='bg-white text-black py-3 px-5 rounded-lg font-medium'>Join</Link>
       </div>
 
 

@@ -1,0 +1,7 @@
+
+import { cookies } from "next/headers";
+import { createServerComponentClient } from "@supabase/auth-helpers-nextjs";
+
+export const createClient = (cookieStore: ReturnType<typeof cookies>) => {
+  return createServerComponentClient({ cookies: () => cookieStore });
+};
